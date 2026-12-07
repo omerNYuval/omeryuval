@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-09-30T17:19:55.197Z",
-  "market": "מדינת אינדיאנה",
+  "generated_at": "2026-12-07T21:00:36.671Z",
+  "market": "Indianapolis, IN",
   "keywords": [
     "garage door repair",
     "garage door spring repair",
@@ -8,22 +8,32 @@
     "garage door won't open",
     "garage door off track"
   ],
-  "balance": 2.027,
-  "totalSpendUsd": 0.9574,
+  "balance": 1.937,
+  "totalSpendUsd": 1.0474,
   "entries": [
     {
-      "date": "2026-09-30",
-      "time": "13:19",
+      "date": "2026-12-07",
+      "time": "16:00",
       "type": "scan",
-      "title": "סריקת מגמה יומית הושלמה",
-      "detail": "נבדקו 5 מונחי מפתח מול מגמת החיפוש של היומיים האחרונים, <bdi dir=\"ltr\">ברמת מדינה (לא ספציפי לעיר)</bdi>. נמצאו 1 מונחים בעלייה.<div class=\"scan-breakdown-label\">פירוט מלא לפי מונח:</div><ul class=\"scan-breakdown\"><li><bdi dir=\"ltr\">garage door repair</bdi>: <bdi dir=\"ltr\">מדד 37/100</bdi> (<bdi dir=\"ltr\">+28%</bdi>)</li><li><bdi dir=\"ltr\">garage door spring repair</bdi>: <bdi dir=\"ltr\">מדד –/100</bdi> (<bdi dir=\"ltr\">אין נתון להשוואה</bdi>)</li><li><bdi dir=\"ltr\">garage door opener repair</bdi>: <bdi dir=\"ltr\">מדד 6/100</bdi> (<bdi dir=\"ltr\">אין נתון להשוואה</bdi>)</li><li><bdi dir=\"ltr\">garage door won't open</bdi>: <bdi dir=\"ltr\">מדד –/100</bdi> (<bdi dir=\"ltr\">אין נתון להשוואה</bdi>)</li><li><bdi dir=\"ltr\">garage door off track</bdi>: <bdi dir=\"ltr\">מדד –/100</bdi> (<bdi dir=\"ltr\">אין נתון להשוואה</bdi>)</li></ul>",
-      "region": "מדינת אינדיאנה",
+      "title": "סריקת ביקוש הושלמה",
+      "detail": "נבדקו 5 מונחי מפתח מרכזיים מול נתוני חיפוש אמיתיים עבור <bdi dir=\"ltr\">Indianapolis, IN</bdi> (הרצה חודשית). נמצאו 1 מונחים בעלייה.<div class=\"scan-breakdown-label\">פירוט מלא לפי מונח:</div><ul class=\"scan-breakdown\"><li><bdi dir=\"ltr\">garage door repair</bdi>: <bdi dir=\"ltr\">720 חיפושים לחודש</bdi> (<bdi dir=\"ltr\">+0%</bdi>)</li><li><bdi dir=\"ltr\">garage door spring repair</bdi>: <bdi dir=\"ltr\">70 חיפושים לחודש</bdi> (<bdi dir=\"ltr\">+250%</bdi>)</li><li><bdi dir=\"ltr\">garage door opener repair</bdi>: <bdi dir=\"ltr\">720 חיפושים לחודש</bdi> (<bdi dir=\"ltr\">-87%</bdi>)</li><li><bdi dir=\"ltr\">garage door won't open</bdi>: <bdi dir=\"ltr\">20 חיפושים לחודש</bdi> (<bdi dir=\"ltr\">+0%</bdi>)</li><li><bdi dir=\"ltr\">garage door off track</bdi>: <bdi dir=\"ltr\">10 חיפושים לחודש</bdi> (<bdi dir=\"ltr\">+0%</bdi>)</li></ul>",
+      "region": "Indianapolis, IN",
       "tags": [
-        "הרצה יומית",
-        "ברמת מדינה (לא ספציפי לעיר)",
-        "DEBUG subregion: task status 40501: Invalid Field: 'location_name'."
+        "חודשי"
       ],
-      "costUsd": 0.011
+      "costUsd": 0.09
+    },
+    {
+      "date": "2026-12-07",
+      "time": "16:00",
+      "type": "score",
+      "title": "עלייה בביקוש: <bdi dir=\"ltr\">garage door spring repair</bdi>",
+      "detail": "נפח החיפוש למונח <bdi dir=\"ltr\">\"garage door spring repair\"</bdi> עלה ב-<bdi dir=\"ltr\">250%</bdi> לעומת החודש הקודם באזור <bdi dir=\"ltr\">Indianapolis, IN</bdi> (נפח נוכחי: כ-<bdi dir=\"ltr\">70</bdi> חיפושים בחודש).",
+      "region": "Indianapolis, IN",
+      "tags": [
+        "+250%",
+        "70 חיפושים לחודש"
+      ]
     },
     {
       "date": "2026-09-30",
@@ -40,16 +50,17 @@
     },
     {
       "date": "2026-09-30",
-      "time": "12:39",
-      "type": "score",
-      "title": "עלייה במגמת חיפוש: <bdi dir=\"ltr\">garage door repair</bdi>",
-      "detail": "מדד העניין במונח <bdi dir=\"ltr\">\"garage door repair\"</bdi> עלה ב-<bdi dir=\"ltr\">24%</bdi> מהיום שלפני, <bdi dir=\"ltr\">ברמת מדינה (לא ספציפי לעיר)</bdi> (מדד יחסי, לא נפח חיפושים מוחלט: <bdi dir=\"ltr\">36</bdi>/100).",
+      "time": "13:19",
+      "type": "scan",
+      "title": "סריקת מגמה יומית הושלמה",
+      "detail": "נבדקו 5 מונחי מפתח מול מגמת החיפוש של היומיים האחרונים, <bdi dir=\"ltr\">ברמת מדינה (לא ספציפי לעיר)</bdi>. נמצאו 1 מונחים בעלייה.<div class=\"scan-breakdown-label\">פירוט מלא לפי מונח:</div><ul class=\"scan-breakdown\"><li><bdi dir=\"ltr\">garage door repair</bdi>: <bdi dir=\"ltr\">מדד 37/100</bdi> (<bdi dir=\"ltr\">+28%</bdi>)</li><li><bdi dir=\"ltr\">garage door spring repair</bdi>: <bdi dir=\"ltr\">מדד –/100</bdi> (<bdi dir=\"ltr\">אין נתון להשוואה</bdi>)</li><li><bdi dir=\"ltr\">garage door opener repair</bdi>: <bdi dir=\"ltr\">מדד 6/100</bdi> (<bdi dir=\"ltr\">אין נתון להשוואה</bdi>)</li><li><bdi dir=\"ltr\">garage door won't open</bdi>: <bdi dir=\"ltr\">מדד –/100</bdi> (<bdi dir=\"ltr\">אין נתון להשוואה</bdi>)</li><li><bdi dir=\"ltr\">garage door off track</bdi>: <bdi dir=\"ltr\">מדד –/100</bdi> (<bdi dir=\"ltr\">אין נתון להשוואה</bdi>)</li></ul>",
       "region": "מדינת אינדיאנה",
       "tags": [
-        "+24%",
-        "יומי",
-        "ברמת מדינה (לא ספציפי לעיר)"
-      ]
+        "הרצה יומית",
+        "ברמת מדינה (לא ספציפי לעיר)",
+        "DEBUG subregion: task status 40501: Invalid Field: 'location_name'."
+      ],
+      "costUsd": 0.011
     },
     {
       "date": "2026-09-30",
@@ -64,6 +75,19 @@
         "DEBUG subregion: [{\"position\":1,\"type\":\"subregion_interests\",\"keywords\":[\"garage door repair\"],\"interests\":[{\"keyword\":\"garage door repair\",\"values\":[{\"geo_id\":null,\"geo_name\":\"Florida\",\"value\":24},{\"geo_id\":null,\"geo_name\":\"New Jersey\",\"value\":38},{\"geo_id\":null,\"geo_name\":\"New York\",\"value\":20},{\"geo_id\":null,\"geo_name\":\"Pennsylvania\",\"value\":36},{\"geo_id\":null,\"geo_name\":\"Texas\",\"value\":18},{\"geo_id\":null,\"geo_name\":\"Washington\",\"value\":100}]}],\"interests_comparison\":null}]"
       ],
       "costUsd": 0.0134
+    },
+    {
+      "date": "2026-09-30",
+      "time": "12:39",
+      "type": "score",
+      "title": "עלייה במגמת חיפוש: <bdi dir=\"ltr\">garage door repair</bdi>",
+      "detail": "מדד העניין במונח <bdi dir=\"ltr\">\"garage door repair\"</bdi> עלה ב-<bdi dir=\"ltr\">24%</bdi> מהיום שלפני, <bdi dir=\"ltr\">ברמת מדינה (לא ספציפי לעיר)</bdi> (מדד יחסי, לא נפח חיפושים מוחלט: <bdi dir=\"ltr\">36</bdi>/100).",
+      "region": "מדינת אינדיאנה",
+      "tags": [
+        "+24%",
+        "יומי",
+        "ברמת מדינה (לא ספציפי לעיר)"
+      ]
     },
     {
       "date": "2026-09-27",
@@ -117,19 +141,6 @@
     {
       "date": "2026-09-12",
       "time": "15:59",
-      "type": "scan",
-      "title": "סריקת מגמה יומית הושלמה",
-      "detail": "נבדקו 5 מונחי מפתח מול מגמת החיפוש של היומיים האחרונים, <bdi dir=\"ltr\">ברמת מדינה (לא ספציפי לעיר)</bdi>. נמצאו 1 מונחים בעלייה.",
-      "region": "מדינת אינדיאנה",
-      "tags": [
-        "הרצה יומית",
-        "ברמת מדינה (לא ספציפי לעיר)"
-      ],
-      "costUsd": 0.011
-    },
-    {
-      "date": "2026-09-12",
-      "time": "15:59",
       "type": "score",
       "title": "עלייה במגמת חיפוש: <bdi dir=\"ltr\">garage door repair</bdi>",
       "detail": "מדד העניין במונח <bdi dir=\"ltr\">\"garage door repair\"</bdi> עלה ב-<bdi dir=\"ltr\">56%</bdi> מהיום שלפני, <bdi dir=\"ltr\">ברמת מדינה (לא ספציפי לעיר)</bdi> (מדד יחסי, לא נפח חיפושים מוחלט: <bdi dir=\"ltr\">78</bdi>/100).",
@@ -142,7 +153,7 @@
     },
     {
       "date": "2026-09-12",
-      "time": "15:08",
+      "time": "15:59",
       "type": "scan",
       "title": "סריקת מגמה יומית הושלמה",
       "detail": "נבדקו 5 מונחי מפתח מול מגמת החיפוש של היומיים האחרונים, <bdi dir=\"ltr\">ברמת מדינה (לא ספציפי לעיר)</bdi>. נמצאו 1 מונחים בעלייה.",
@@ -165,6 +176,19 @@
         "יומי",
         "ברמת מדינה (לא ספציפי לעיר)"
       ]
+    },
+    {
+      "date": "2026-09-12",
+      "time": "15:08",
+      "type": "scan",
+      "title": "סריקת מגמה יומית הושלמה",
+      "detail": "נבדקו 5 מונחי מפתח מול מגמת החיפוש של היומיים האחרונים, <bdi dir=\"ltr\">ברמת מדינה (לא ספציפי לעיר)</bdi>. נמצאו 1 מונחים בעלייה.",
+      "region": "מדינת אינדיאנה",
+      "tags": [
+        "הרצה יומית",
+        "ברמת מדינה (לא ספציפי לעיר)"
+      ],
+      "costUsd": 0.011
     },
     {
       "date": "2026-09-10",
@@ -245,6 +269,18 @@
     }
   ],
   "logHistory": [
+    {
+      "date": "2026-12-07",
+      "time": "16:00",
+      "type": "scan",
+      "title": "סריקת ביקוש הושלמה",
+      "detail": "נבדקו 5 מונחי מפתח מרכזיים מול נתוני חיפוש אמיתיים עבור <bdi dir=\"ltr\">Indianapolis, IN</bdi> (הרצה חודשית). נמצאו 1 מונחים בעלייה.<div class=\"scan-breakdown-label\">פירוט מלא לפי מונח:</div><ul class=\"scan-breakdown\"><li><bdi dir=\"ltr\">garage door repair</bdi>: <bdi dir=\"ltr\">720 חיפושים לחודש</bdi> (<bdi dir=\"ltr\">+0%</bdi>)</li><li><bdi dir=\"ltr\">garage door spring repair</bdi>: <bdi dir=\"ltr\">70 חיפושים לחודש</bdi> (<bdi dir=\"ltr\">+250%</bdi>)</li><li><bdi dir=\"ltr\">garage door opener repair</bdi>: <bdi dir=\"ltr\">720 חיפושים לחודש</bdi> (<bdi dir=\"ltr\">-87%</bdi>)</li><li><bdi dir=\"ltr\">garage door won't open</bdi>: <bdi dir=\"ltr\">20 חיפושים לחודש</bdi> (<bdi dir=\"ltr\">+0%</bdi>)</li><li><bdi dir=\"ltr\">garage door off track</bdi>: <bdi dir=\"ltr\">10 חיפושים לחודש</bdi> (<bdi dir=\"ltr\">+0%</bdi>)</li></ul>",
+      "region": "Indianapolis, IN",
+      "tags": [
+        "חודשי"
+      ],
+      "costUsd": 0.09
+    },
     {
       "date": "2026-09-30",
       "time": "13:19",
